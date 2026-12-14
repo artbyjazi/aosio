@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-habit-listing
+expected_outcome: |
+  A corrected listing (name, subtitle, keywords per locale) within Apple limits, with wasted and risky keywords removed, and a short list of what was wrong.
+context:
+  scaffold_script: place-files.sh

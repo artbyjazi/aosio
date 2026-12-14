@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: schema-and-crawler-files
+expected_outcome: |
+  Home-page JSON-LD, robots.txt and llms.txt files plus a short action list covering indexing in the search engines AI assistants use.

@@ -1,0 +1,8 @@
+{
+  "en-US": {"name": "Loop", "subtitle": "Habit tracker app for daily habits and goals",
+            "keywords": "habit, habits, tracker, streaks, daily, goals, routine, apple watch, free habit app, productivity, self care, reminder",
+            "description": "Loop helps you build habits. Track on your Apple Watch, get daily reminders, sync with friends."},
+  "en-GB": {"name": "Loop", "subtitle": "Habit tracker app for daily habits and goals",
+            "keywords": "habit, habits, tracker, streaks, daily, goals, routine, apple watch, free habit app, productivity, self care, reminder",
+            "description": "Loop helps you build habits."}
+}

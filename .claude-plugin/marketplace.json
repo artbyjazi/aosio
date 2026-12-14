@@ -1,0 +1,15 @@
+{
+  "name": "aosio",
+  "owner": {
+    "name": "Adaptiv Apps Inc."
+  },
+  "description": "AOSio (App AEO-SEO): Skills for AI answer-engine visibility (AEO/GEO), SEO and App Store Optimization for apps and small products.",
+  "plugins": [
+    {
+      "name": "aosio",
+      "source": "./",
+      "description": "AOSio (App AEO-SEO): AEO, SEO and ASO skills for apps and small products: audit AI visibility, build citable sites, optimize App Store listings, and run ethical outreach.",
+      "version": "0.1.0"
+    }
+  ]
+}

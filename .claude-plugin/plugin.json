@@ -1,0 +1,22 @@
+{
+  "name": "aosio",
+  "version": "0.1.0",
+  "description": "AOSio (App AEO-SEO): get an app or small product found and recommended by AI answer engines (ChatGPT, Gemini, Perplexity, Claude, Copilot), search, and the App Store \u2014 visibility audits, AEO-ready sites, ASO, and ethical outreach.",
+  "author": {
+    "name": "Adaptiv Apps Inc."
+  },
+  "license": "MIT",
+  "keywords": [
+    "aeo",
+    "geo",
+    "seo",
+    "aso",
+    "app-store",
+    "llms-txt",
+    "schema",
+    "ai-visibility",
+    "marketing"
+  ],
+  "homepage": "https://github.com/artbyjazi/aosio",
+  "repository": "https://github.com/artbyjazi/aosio"
+}

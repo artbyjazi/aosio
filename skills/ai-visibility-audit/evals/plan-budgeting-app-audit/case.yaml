@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: plan-budgeting-app-audit
+expected_outcome: |
+  A versioned prompt set, run instructions, and a results tracking sheet suitable for repeat monthly audits.
